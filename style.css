@@ -1,0 +1,163 @@
+body {
+            margin: 0;
+            font-family: 'Quicksand', cursive;
+            /* background-color: rgb(255, 213, 219); */
+            background-image: url('pink.jpg');
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            padding-top: 60px;
+        }
+
+        .menu-topo {
+            font-family: 'Quicksand', cursive;
+            background-color: rgba(253, 186, 186, 0.788);
+            position: fixed;
+            top: 0;
+            font-size: 20px;
+            width: 100%;
+            z-index: 1000;
+        }
+
+        /* base para o resto do refinamento do menu. */
+
+        .menu-topo ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* .menu-topo ul define o estilo da lista de navegação, removendo marcadores e centralizando os itens. */
+
+        .menu-topo li {
+            margin: 0;
+        }
+
+        /* .menu-topo li define o estilo dos itens da lista, removendo margens. */
+
+        .menu-topo a {
+            display: block;
+            padding: 15px 20px;
+            color: rgb(114, 51, 51);
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+
+        /* estilo dos links do menu, incluindo cor, espaçamento e transição para o efeito hover*/
+
+
+        .menu-topo a:hover {
+            background-color: #555;
+        }
+
+        /* muda a cor de fundo quando se passa o mouse. */
+
+
+
+        /* Imagem de GarryKillian no Freepik */
+
+        .sm-secao {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            max-width: 1100px;
+            margin: 40px auto;
+            border-radius: 15px;
+            background-color: rgba(253, 186, 186, 0.788);
+        }
+
+        .sm-secao2 {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 20px;
+            box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+            max-width: 900px;
+            margin: 20px auto;
+            border-radius: 15px;
+            background-color: rgba(253, 186, 186, 0.788);
+        }
+
+        .sm-imagem img {
+            max-width: 300px;
+            height: auto;
+            max-width: 300px;
+            border-radius: 5px;
+            box-shadow: 0 0 30px rgba(253, 186, 186, 0.788);
+        }
+
+        .sm-imagem img:hover { transform: scale(1.05); transition: transform 0.3s ease; }
+
+
+        /* .home-secao e .home-secao2 são os "caixotes" de texto que ficarão no centro da pagina. */
+
+        .sm-texto {
+            flex: 1;
+            padding-right: 20px;
+            font-size: 1.3rem;
+            font-family: 'Quicksand', cursive;
+            color:  rgb(114, 51, 51);
+        }
+
+        .sm-texto2 {
+            flex: 2;
+            padding-right: 20px;
+            font-size: 1.3rem;
+            font-family: 'Quicksand', cursive;
+            color:  rgb(114, 51, 51);
+        }
+
+        
+
+        hm {
+            font-family: 'Urbanist', sans-serif;
+            color: rgb(114, 51, 51);
+            font-size: 60px;
+        }
+
+
+        footer {
+            background-color: rgba(253, 186, 186, 0.788);
+            color: rgb(114, 51, 51);
+            text-align: center;
+            padding: 5px 0;
+            font-size: 18px;
+            font-family: 'Quicksand', cursive;
+            position: relative;
+            bottom: 0;
+            width: 100%;
+            margin-top: 40px;
+        }
+
+        /* .footer-container é a div que envolve as colunas do rodapé, e .footer-column é a classe para cada coluna individual. */
+
+        .footer-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+        }
+
+        .footer-column {
+            flex: 1;
+            margin: 10px;
+            min-width: 150px;
+        }
+
+        @media (max-width: 600px) {
+            .footer-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        /* @media serve para definir regras específicas para diferentes tamanhos de tela, deixando o design resposivo */
+
+        a {
+            color: rgb(114, 51, 51);
+            text-decoration: underline;
+        }
